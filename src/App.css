@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #F5F5DC;
+  font-family: Arial, sans-serif;
+  color: #02133a;
+}
+
+.app {
+  height: 100vh;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title-section h1 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.title-section p {
+  margin: 0;
+  font-size: 20px;  
+}
+
+.lesson-box {
+  min-width: 200px;
+  height: 70px;
+  border-radius: 26px;
+  border: 2px solid #2760ff;
+  background: #081f57;
+  color: #F5F5DC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.graph-box {
+  position: relative;
+  flex: 1;
+  border-radius: 35px;
+  overflow: hidden;
+  color: #F5F5DC;
+  border: 2px solid #2760ff;
+  background: #011033;
+}
+
+.grid {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,0.05) 1px,
+      transparent 1px
+    );
+  background-size: 60px 60px;
+}
+
+.graph-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.message-box {
+  height: 65px;
+  border-radius: 28px;
+  border: 2px solid #2760ff;
+  background: #081f57;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: #F5F5DC;
+}
+
+.footer {
+  display: flex;
+  gap: 8px;
+}
+
+.action-box {
+  width: 50%;
+  justify-content: space-around;
+  color: #F5F5DC;
+  font-size: 24px;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #fbfbed;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.popup {
+  width: 520px;
+  background: #081f57;
+  border: 3px solid #2760ff;
+  border-radius: 30px;
+  padding: 40px;
+  text-align: center;
+}
+
+.popup h1 {
+  margin-top: 0;
+  color: #ff6767;
+  font-size: 34px;
+}
+
+.popup p {
+  font-size: 22px;
+}
+
+.popup-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.popup-buttons button {
+  border: none;
+  padding: 18px;
+  border-radius: 18px;
+  background:
+    linear-gradient(
+      to right,
+      #00c2ff,
+      #0066ff
+    );
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.popup-buttons button:hover {
+  transform: scale(1.04);
+}
